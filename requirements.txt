@@ -1,0 +1,12 @@
+ctransformers
+sentence-transformers
+pinecone-client
+langchain
+flask
+langchain-groq
+langchain-community
+langchain-pinecone
+pypdf
+python-dotenv
+-e . 
+#whenever we will be installing this file -e . will automatically install setup.py creates .egg_info file
